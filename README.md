@@ -1,0 +1,2 @@
+C project for exploring the [BLAS/LAPACK](https://www.netlib.org/blas/) libraries for linear algebra.
+Implements [PCA](https://en.wikipedia.org/wiki/Principal_component_analysis) and [ICA](https://en.wikipedia.org/wiki/Independent_component_analysis) algorithms.
