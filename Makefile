@@ -1,5 +1,5 @@
 CC      = gcc
-CFLAGS  = -Wall -Wextra -O2 -Iinclude
+CFLAGS  = -Wall -Wextra -Iinclude -O2
 LDFLAGS = -llapack -lblas -lm
 # If using OpenBLAS instead, replace the line above with:
 #   LDFLAGS = -lopenblas -lm
