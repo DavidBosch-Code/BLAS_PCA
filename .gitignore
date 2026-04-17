@@ -2,3 +2,4 @@
 *.dat
 signals.png
 pca_ica_demo
+.clangd
